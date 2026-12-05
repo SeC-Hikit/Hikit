@@ -31,7 +31,7 @@
         <dependency>
             <groupId>org.hikit</groupId>
             <artifactId>common</artifactId>
-            <version>1.2</version>
+            <version>1.2.1-SNAPSHOT</version>
         </dependency>
         <dependency>
             <groupId>org.sec</groupId>
